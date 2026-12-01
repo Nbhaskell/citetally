@@ -208,7 +208,7 @@ Other settings (`forced_ocr`, `text_and_image`, `thinking`) and every developmen
 
 Planning documents are in [`docs/`](docs/): [`PRD.md`](docs/PRD.md) (what and why), [`TRD.md`](docs/TRD.md) (architecture, checks, API, evaluation design), [`APP_FLOW.md`](docs/APP_FLOW.md), [`UI_UX_DESIGN_BRIEF.md`](docs/UI_UX_DESIGN_BRIEF.md), [`BACKEND_SCHEMA.md`](docs/BACKEND_SCHEMA.md) (exact names), [`IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.md), [`HARDENING.md`](docs/HARDENING.md) and [`DECISIONS.md`](docs/DECISIONS.md) (every decision the plans did not cover, with the reason).
 
-Part of a family of projects: [citedesk](https://github.com/Nbhaskell/citedesk), [citebook](https://github.com/Nbhaskell/citebook), [citewise-markets](https://github.com/Nbhaskell/citewise-markets), [rag-project](https://github.com/Nbhaskell/rag-project), [citecheck](https://github.com/Nbhaskell/citecheck).
+Part of a family of projects: [citedesk](https://github.com/Nbhaskell/citedesk), [citebook](https://github.com/Nbhaskell/citebook), [citewise-markets](https://github.com/Nbhaskell/citewise-markets), [rag-project](https://github.com/Nbhaskell/rag-project), [citecheck](https://github.com/Nbhaskell/citecheck), [citebrief](https://github.com/Nbhaskell/citebrief) (a morning brief that reads this desk read-only).
 
 ## License
 
