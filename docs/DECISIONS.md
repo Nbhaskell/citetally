@@ -1277,3 +1277,12 @@ Findings 2 and 3 are screen changes and can be tested without a sealed set. Find
 - **Breakpoints** stay at 767px and 1279px, which `DESIGN.md` v1.1 now allows for existing layouts.
 - **Demo notice** stays as the full sentence in the footer (rule 9), which `DESIGN.md` v1.1 now allows.
 - **Top bar** keeps its 5 links; v1.1 allows 6.
+
+### D-096. Development tools with security advisories updated (2026-12-30)
+Open Dependabot alerts covered `vite` (critical, a development server that is open to the network), `cross-spawn` and `minimatch`. All are development tools; nothing that ships changed. Now `vite` 8.3.7, `cross-spawn` 7.1.2, `eslint` 10.17.0 and `typescript-eslint` 8.76.0. The transitive packages `js-yaml`, `parse5` and `semver` moved to fixed releases with `npm audit fix`.
+
+**The `minimatch` override is removed.** It held 11.0.1 for the lint tools, and that release now has advisories of its own; the pin also stopped the Dependabot update. The new lint tools ask for `minimatch` 11 themselves, so 11.0.31 is installed with no override.
+
+**Pillow stays at 13.0.0.** CVE-2026-137940 has no fixed version. It is a crash in `ImageMath`, which Citetally does not use.
+
+Checked: `npm audit` 0, `pip-audit` clean except Pillow, 1742 Python tests, 230 web tests, and lint, types, API types and build pass. The evaluation was not repeated: no package that reads documents changed.
